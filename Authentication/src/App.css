@@ -1,0 +1,81 @@
+/* Body style */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(120deg, #89f7fe 0%, #66a6ff 100%);
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Login & Register container */
+div {
+  background-color: #fff;
+  padding: 40px 30px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  width: 360px;
+  text-align: center;
+  transition: 0.3s all;
+}
+
+/* Headings inside container */
+div h2, div h1 {
+  margin-bottom: 25px;
+  font-size: 28px;
+  color: #333;
+}
+
+/* Input fields inside container */
+div input {
+  width: 100%;
+  padding: 14px 12px;
+  margin: 12px 0;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  outline: none;
+  transition: 0.3s all;
+}
+
+div input:focus {
+  border-color: #4a90e2;
+  box-shadow: 0 0 8px rgba(74,144,226,0.5);
+}
+
+/* Buttons inside container */
+div button {
+  width: 100%;
+  padding: 14px 0;
+  margin-top: 15px;
+  border: none;
+  border-radius: 10px;
+  background-color: #4a90e2;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s all;
+}
+
+div button:hover {
+  background-color: #357ABD;
+  transform: translateY(-2px);
+}
+
+/* Messages inside container */
+div p {
+  margin-top: 15px;
+  color: red;
+  font-weight: 500;
+  font-size: 14px;
+}
+
+/* Responsive */
+@media screen and (max-width: 400px) {
+  div {
+    width: 90%;
+    padding: 30px 20px;
+  }
+}
